@@ -50,7 +50,7 @@ This repository contains a machine learning application designed to predict cust
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/jhachhotu/Churn-Predictor.git
+git clone :https://github.com/Pralad84/Customer-Churn-prediction-
 cd Churn_Prediction_Analysis
 ```
 
@@ -108,7 +108,7 @@ If you wish to retrain the model:
 
 ### Cloud Deployment
 - Platform: Streamlit Community Cloud
-- URL: https://churn-predictor-dui5eddtfmydpmmxdzejmb.streamlit.app/
+- URL: https://h9fzawwjovg3esqxfw7xv9.streamlit.app/
 - Status: Active
 
 ## Important Notes
